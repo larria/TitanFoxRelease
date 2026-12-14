@@ -1,45 +1,45 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.1",
     "change": [
         {
             "type": "feature",
             "typeName": "新增功能",
             "list": [
-                "模拟配装：按装备槽位试穿、比较固定加成与副手冲突、切换两组武器，方案自动保存在本地。",
-                "深色模式：在「设置 → 外观」选择跟随系统、浅色或深色。"
+                "原生技能模拟器支持 11 个专精、双专精、自动记录、撤销与回放。技能树采用接近实机的固定布局，手机横屏使用。",
+                "一键洗点返还全部已投入的点数。回放支持查看洗点前后，以及后续加点。"
             ]
         },
         {
             "type": "improvement",
-            "typeName": "图鉴与易用性",
+            "typeName": "图鉴与配装",
             "list": [
-                "保留带图横幅，装备和词缀卡片默认展开。装备原图放大，属性排名独立呈现。",
-                "补齐图鉴多选筛选、地图手势、速查分组与 Web 离线缓存。",
-                "更换应用图标，并更新 Web、Android、iOS 和 macOS 的构建链。"
+                "更新游戏数据并核对装备搜索。套装部件显示完整图标，史诗为蓝色、传奇为紫色。",
+                "详情页加长掉落列表，怪物图鉴移除头像。神器以外的装备支持定制词缀。",
+                "精简「关于」页面，Web 与 Windows 均标明 2.0.0+升级中。"
             ]
         },
         {
             "type": "bugfix",
             "typeName": "修复",
             "list": [
-                "元素抗性计入火焰、冰冷和闪电三项装备排名。"
+                "修复新版 Android 的在线更新流程。"
             ]
         }
     ],
     "download": {
-        "baiduPanDownloadURL": "https://github.com/larria/TitanFoxRelease/releases/tag/2.0.0",
+        "baiduPanDownloadURL": "https://github.com/larria/TitanFoxRelease/releases/tag/2.0.1",
         "baiduPanVerify": "",
-        "url": "https://github.com/larria/TitanFoxRelease/releases/download/2.0.0/Android.v2.0.0.apk"
+        "url": "https://github.com/larria/TitanFoxRelease/releases/download/2.0.1/Android.v2.0.1.apk"
     },
     "ext": null,
-    "webURL": "https://titanfox.vercel.app",
+    "webURL": "https://larria.github.io/TitanFoxRelease/",
     "contactURL": "https://m.bilibili.com/video/BV15B4y1u7Dr",
     "contactScheme": "bilibili://video/BV15B4y1u7Dr",
     "dialog": {
         "type": "alert",
         "enable": false,
         "force": false,
-        "title": "发现新版本 v2.0.0",
+        "title": "发现新版本 v2.0.1",
         "cont1": {
             "text": "请点击右上角查看新版本功能，欢迎您升级APP，使用更多功能"
         },
@@ -56,7 +56,7 @@
         "type": "alert",
         "enable": false,
         "force": false,
-        "title": "发现新版本 v2.0.0",
+        "title": "发现新版本 v2.0.1",
         "cont1": {
             "text": "请点击右上角查看新版本功能，欢迎您升级APP，使用更多功能"
         },
@@ -70,6 +70,6 @@
     },
     "skillSimulatorURL": "https://nincy2016.github.io/tqcalc/index.htm",
     "app_name": "titanfox",
-    "build_number": "18",
+    "build_number": "20",
     "package_name": "titanfox"
 }

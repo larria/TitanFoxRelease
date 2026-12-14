@@ -17,6 +17,7 @@ const core = [
   'assets/FontManifest.json',
   'assets/fonts/MaterialIcons-Regular.otf',
   'assets/assets/data/data.json',
+  'assets/assets/data/masteries.json',
   'assets/assets/fonts/Cinzel-SemiBold.ttf',
   'assets/assets/fonts/NotoSansSC-Regular.ttf',
   'assets/assets/fonts/NotoSansSC-Bold.ttf',

@@ -1,6 +1,6 @@
 # Titan Fox 发布仓库
 
-本仓库的 `master` 根目录同时部署到 [GitHub Pages](https://larria.github.io/TitanFoxRelease/) 和 [Vercel](https://titanfox.vercel.app)。Flutter 源码在 [Titan-Fox](https://github.com/larria/Titan-Fox)，这里存放网页版构建产物和应用通过网络读取的发布数据。
+GitHub Pages 从本仓库的 `master` 根目录发布网页版。这里存放网页版构建产物和应用通过网络读取的发布数据。[网页版](https://larria.github.io/TitanFoxRelease/) · [Flutter 源码](https://github.com/larria/Titan-Fox)
 
 | 路径 | 用途 |
 | --- | --- |
@@ -10,7 +10,7 @@
 | `app-release.apk` | 兼容历史直链的 ARM 手机安装包，支持 arm64-v8a 和 armeabi-v7a |
 | `tqcalc.zip` | 历史技能模拟器归档 |
 
-2.0.0 的 Android 通用包支持 ARM 与 x86_64，在 [GitHub Release](https://github.com/larria/TitanFoxRelease/releases/tag/2.0.0) 下载。Android 更新沿用原签名。同一发布页也提供 macOS 通用压缩包与供自行重签的 iOS 真机 IPA。
+2.0.1 的 Android 通用包支持 ARM 与 x86_64，在 [GitHub Release](https://github.com/larria/TitanFoxRelease/releases/tag/2.0.1) 下载。Android 更新沿用原签名。同一发布页也提供 macOS 通用压缩包与供自行重签的 iOS 真机 IPA。
 
 ## 更新网页版和下载
 
