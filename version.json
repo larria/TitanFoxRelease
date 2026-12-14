@@ -1,43 +1,35 @@
 {
-    "version": "1.0.8",
+    "version": "2.0.0",
     "change": [
         {
-            "type": "important",
-            "typeName": "升级提醒",
+            "type": "feature",
+            "typeName": "新增功能",
             "list": [
-                "Android版从1.0.2起新增应用签名（低于1.0.2需先卸载原APP后重新安装，请注意保存数据）"
+                "模拟配装：按装备槽位试穿、比较固定加成与副手冲突、切换两组武器，方案自动保存在本地。",
+                "深色模式：在「设置 → 外观」选择跟随系统、浅色或深色。"
             ]
         },
         {
-            "type": "feature",
-            "typeName": "功能性",
+            "type": "improvement",
+            "typeName": "图鉴与易用性",
             "list": [
-                "实现“属性数值化”，此机制是实现模拟配置的必要前置",
-                "新增装备属性Top10提醒、属性Top10排行",
-                "装备搜索项加入“赋予技能”等（2个）",
-                "更新目前最详实的dlc永恒余烬攻略地图（原作者：贴吧@吹杨の风帆）"
+                "保留带图横幅，装备和词缀卡片默认展开。装备原图放大，属性排名独立呈现。",
+                "补齐图鉴多选筛选、地图手势、速查分组与 Web 离线缓存。",
+                "更换应用图标，并更新 Web、Android、iOS 和 macOS 的构建链。"
             ]
         },
         {
             "type": "bugfix",
-            "typeName": "优化 & Bug修正",
+            "typeName": "修复",
             "list": [
-                "对装备属性的数值项反色标识",
-                "其它零散的UI方面的小优化"
-            ]
-        },
-        {
-            "type": "base",
-            "typeName": "基础SDK升级",
-            "list": [
-                "软件内核flutter SDK由3.10.2升级为3.16.5，修复部分基础兼容性问题，以提前兼容各平台最新内核"
+                "元素抗性计入火焰、冰冷和闪电三项装备排名。"
             ]
         }
     ],
     "download": {
-        "baiduPanDownloadURL": "https://pan.baidu.com/s/1wvcPOrj-oXEddB08LxEYYA",
-        "baiduPanVerify": "dkhc",
-        "url": "https://larria.github.io/TitanFoxRelease/app-release.apk"
+        "baiduPanDownloadURL": "https://github.com/larria/TitanFoxRelease/releases/tag/2.0.0",
+        "baiduPanVerify": "",
+        "url": "https://github.com/larria/TitanFoxRelease/releases/download/2.0.0/Android.v2.0.0.apk"
     },
     "ext": null,
     "webURL": "https://titanfox.vercel.app",
@@ -47,7 +39,7 @@
         "type": "alert",
         "enable": false,
         "force": false,
-        "title": "发现新版本 v0.9.4 AE",
+        "title": "发现新版本 v2.0.0",
         "cont1": {
             "text": "请点击右上角查看新版本功能，欢迎您升级APP，使用更多功能"
         },
@@ -64,7 +56,7 @@
         "type": "alert",
         "enable": false,
         "force": false,
-        "title": "发现新版本 v0.9.4 AE",
+        "title": "发现新版本 v2.0.0",
         "cont1": {
             "text": "请点击右上角查看新版本功能，欢迎您升级APP，使用更多功能"
         },
@@ -76,5 +68,8 @@
             "url": "https://m.bilibili.com/video/BV15B4y1u7Dr"
         }
     },
-    "skillSimulatorURL" : "https://nincy2016.github.io/tqcalc/index.htm"
+    "skillSimulatorURL": "https://nincy2016.github.io/tqcalc/index.htm",
+    "app_name": "titanfox",
+    "build_number": "18",
+    "package_name": "titanfox"
 }
