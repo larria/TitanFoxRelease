@@ -3,10 +3,10 @@
     "short_name": "Titan Fox",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#1b1814",
-    "theme_color": "#1b1814",
-    "description": "泰坦之旅中文图鉴",
-    "orientation": "any",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "泰坦之旅资料APP",
+    "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
         {
@@ -15,7 +15,7 @@
             "type": "image/png"
         },
         {
-            "src": "icons/tflogo-512.png",
+            "src": "icons/tflogo.png",
             "sizes": "512x512",
             "type": "image/png"
         }

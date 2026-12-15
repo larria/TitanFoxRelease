@@ -2,11 +2,12 @@
 
 GitHub Pages 从本仓库的 `master` 根目录发布网页版。这里存放网页版构建产物和应用通过网络读取的发布数据。[网页版](https://larria.github.io/TitanFoxRelease/) · [Flutter 源码](https://github.com/larria/Titan-Fox)
 
+当前网页版和应用在线升级目标均为 v1.0.8。已经安装新版的应用仍可通过同一地址获取独立的游戏数据。
+
 | 路径 | 用途 |
 | --- | --- |
-| `index.html`、`flutter_bootstrap.js`、`assets/`、`canvaskit/` | 静态网页版、图鉴资源及离线缓存 |
+| `index.html`、`main.dart.js`、`assets/`、`canvaskit/` | 当前 v1.0.8 网页版、图鉴资源及离线缓存 |
 | `version.json` | 应用在线升级清单，包含目标版本、更新说明、下载地址与公告 |
-| `web-version.json` | 网页版自身的构建版本信息 |
 | `article.json`、`comment.json` | 速查攻略目录和玩家点评 |
 | `game-data/manifest.json`、`game-data/datasets/`、`game-data/assets/` | 可独立于应用发版的游戏数据清单、数据集和附加图片 |
 | `app-release.apk` | 应用在线升级清单使用的 Android 安装包，也兼容历史直链 |
