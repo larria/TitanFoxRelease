@@ -1,0 +1,206 @@
+{
+  "chapters": [
+    {
+      "name": "希腊",
+      "preview": "act1.webp",
+      "maps": [
+        {
+          "name": "希腊",
+          "image": "Act1a.jpg"
+        },
+        {
+          "name": "克里特岛",
+          "image": "Act1b.jpg"
+        }
+      ]
+    },
+    {
+      "name": "埃及",
+      "preview": "act2.webp",
+      "maps": [
+        {
+          "name": "埃及",
+          "image": "Act2.jpg"
+        }
+      ]
+    },
+    {
+      "name": "东方",
+      "preview": "act3.webp",
+      "maps": [
+        {
+          "name": "巴比伦",
+          "image": "Act3a.jpg"
+        },
+        {
+          "name": "丝绸之路",
+          "image": "Act3b.jpg"
+        },
+        {
+          "name": "中国",
+          "image": "Act3c.jpg"
+        }
+      ]
+    },
+    {
+      "name": "不朽王座",
+      "preview": "act4.webp",
+      "maps": [
+        {
+          "name": "奥林匹斯",
+          "image": "Act3d.jpg"
+        },
+        {
+          "name": "罗德岛",
+          "image": "Act4a.jpg"
+        },
+        {
+          "name": "伊庇鲁斯",
+          "image": "Act4b.jpg"
+        },
+        {
+          "name": "冥河",
+          "image": "Act4c.jpg"
+        },
+        {
+          "name": "审判平原",
+          "image": "Act4d.jpg"
+        },
+        {
+          "name": "审判之塔",
+          "image": "Act4e.jpg"
+        },
+        {
+          "name": "极乐境",
+          "image": "Act4f.jpg"
+        },
+        {
+          "name": "冥殿",
+          "image": "Act4g.jpg"
+        }
+      ]
+    },
+    {
+      "name": "诸神之黄昏",
+      "preview": "act5.webp",
+      "maps": [
+        {
+          "name": "科林斯",
+          "image": "bd1.png"
+        },
+        {
+          "name": "海涅堡",
+          "image": "bd2.png"
+        },
+        {
+          "name": "格劳堡",
+          "image": "bd3.png"
+        },
+        {
+          "name": "斯坎迪亚",
+          "image": "bd4.png"
+        },
+        {
+          "name": "黑暗大地",
+          "image": "bd5.png"
+        },
+        {
+          "name": "阿斯加德&巨人国",
+          "image": "bd6.png"
+        },
+        {
+          "name": "火焰国",
+          "image": "bd8.png"
+        }
+      ]
+    },
+    {
+      "name": "亚特兰蒂斯",
+      "preview": "act6.webp",
+      "maps": [
+        {
+          "name": "加迪尔",
+          "image": "at1.jpg"
+        },
+        {
+          "name": "高卢斯",
+          "image": "at2.jpg"
+        },
+        {
+          "name": "阿特拉斯山",
+          "image": "at3.jpg"
+        },
+        {
+          "name": "赫斯珀里德斯圣园",
+          "image": "at4.png"
+        },
+        {
+          "name": "亚特兰蒂斯外城",
+          "image": "at5.jpg"
+        },
+        {
+          "name": "亚特兰蒂斯内城",
+          "image": "at6.jpg"
+        },
+        {
+          "name": "波塞冬神庙",
+          "image": "at7.png"
+        },
+        {
+          "name": "亚特兰蒂斯高上区",
+          "image": "at8.png"
+        }
+      ]
+    },
+    {
+      "name": "永恒余烬",
+      "preview": "act7.webp",
+      "maps": [
+        {
+          "name": "第一幕：夏宫至平阳城 (1)",
+          "image": "at7_1.jpg"
+        },
+        {
+          "name": "第一幕：夏宫至平阳城 (2)",
+          "image": "at7_2.jpg"
+        },
+        {
+          "name": "第一幕：夏宫至平阳城 (3)",
+          "image": "at7_3.jpg"
+        },
+        {
+          "name": "第二幕：飞往八柱",
+          "image": "at7_4.jpg"
+        },
+        {
+          "name": "第三幕：天宫",
+          "image": "at7_5.jpg"
+        },
+        {
+          "name": "第四幕：艾斯尤特营地",
+          "image": "at7_6.jpg"
+        },
+        {
+          "name": "第五幕：埃及大墓地 (1)",
+          "image": "at7_7.jpg"
+        },
+        {
+          "name": "第五幕：埃及大墓地 (2)",
+          "image": "at7_8.jpg"
+        },
+        {
+          "name": "第五幕：埃及大墓地 (3)",
+          "image": "at7_9.jpg"
+        },
+        {
+          "name": "第五幕：埃及大墓地 (4)",
+          "image": "at7_10.jpg"
+        },
+        {
+          "name": "第六幕：终章",
+          "image": "at7_11.jpg"
+        }
+      ]
+    }
+  ]
+}

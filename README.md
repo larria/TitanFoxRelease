@@ -7,10 +7,13 @@ GitHub Pages 从本仓库的 `master` 根目录发布网页版。这里存放网
 | `index.html`、`flutter_bootstrap.js`、`assets/`、`canvaskit/` | 静态网页版、图鉴资源及离线缓存 |
 | `version.json` | 供网页读取本机版本，也供应用读取更新说明、下载地址与公告 |
 | `article.json`、`comment.json` | 速查攻略目录和玩家点评 |
+| `game-data/manifest.json`、`game-data/datasets/`、`game-data/assets/` | 可独立于应用发版的游戏数据清单、数据集和附加图片 |
 | `app-release.apk` | 兼容历史直链的 ARM 手机安装包，支持 arm64-v8a 和 armeabi-v7a |
 | `tqcalc.zip` | 历史技能模拟器归档 |
 
-2.0.1 的 Android 通用包支持 ARM 与 x86_64，在 [GitHub Release](https://github.com/larria/TitanFoxRelease/releases/tag/2.0.1) 下载。Android 更新沿用原签名。同一发布页也提供 macOS 通用压缩包与供自行重签的 iOS 真机 IPA。
+v2.1.0 的 Android 通用包支持 ARM 与 x86_64，在 [GitHub Release](https://github.com/larria/TitanFoxRelease/releases/tag/2.1.0) 下载。Android 更新沿用原签名。同一发布页也提供 macOS 通用压缩包与供自行重签的 iOS 真机 IPA。
+
+v2.1.0 起，应用保留随包资料，并通过 [游戏数据清单](game-data/manifest.json) 检查更新。更新游戏数据时提交递增修订号的清单和新增的内容文件即可。
 
 ## 更新网页版和下载
 

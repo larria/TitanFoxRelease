@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ring" x1="10" y1="53" x2="52" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#875036"/>
+      <stop offset=".27" stop-color="#C68C55"/>
+      <stop offset=".68" stop-color="#91613C"/>
+      <stop offset="1" stop-color="#E9BB77"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="12" y1="46" x2="35" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9C502C"/>
+      <stop offset=".48" stop-color="#C88144"/>
+      <stop offset="1" stop-color="#EAB774"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="27" y1="53" x2="43" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B37241"/>
+      <stop offset=".56" stop-color="#E9B975"/>
+      <stop offset="1" stop-color="#F5D9A3"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="12" y1="42" x2="38" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9B777"/>
+      <stop offset=".55" stop-color="#C7874B"/>
+      <stop offset="1" stop-color="#975632"/>
+    </linearGradient>
+  </defs>
+  <path d="M5.7 27.5C8.5 16.3 18.8 7.7 31 7.7c13.8 0 24.6 9 27 21.1M57.7 40.1c-2 5.7-5.1 9.7-9.5 13.1M30.8 59.1C19 58.4 9.8 50.9 6.7 43.7" fill="none" stroke="url(#ring)" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M35.1 20.6 45.5 12.9c.5 4 .3 8.5-.8 12.6z" fill="#A15C37"/>
+  <path d="M24.8 4.2c5.2 6.3 10.3 12.9 14.5 18.5 4.6 2 7.2 5.7 9.8 7.5 3.2 1.4 7 2 10.3 2.7-2 2.6-4.5 4.1-7.3 4.1h-4.7c-5.3 0-10.3 2.5-9.5 6.4 1 4.2 5.2 8 6.2 14-4-4.6-9.3-7.4-13.6-10.1-4.8-3-8.2-6.7-6.5-10.6-5 1-8.8 3.1-12.7 5.8.6-4.6-2.6-6.8-7.1-5.1 4.2-5.8 10.7-8.9 17.9-10.9-2.3-2.5-4-5.4-4.5-8.8 1.6 1.8 3.2 2.9 5.3 3.3-.6-5.1.5-11.1 1.9-16.8z" fill="url(#copper)"/>
+  <path d="M25.5 8.2c2.5 5.2 5.1 10.4 8.7 14.6-4.9-1-8.9-4.6-8.7-14.6z" fill="#7D402A"/>
+  <path d="M26.7 35.8c5.6-5.6 10.7-5.6 16.8-3.8 5.5 1.6 10.5 1.9 15.9.9-2 2.6-4.5 4.1-7.3 4.1h-4.7c-5.3 0-10.3 2.5-9.5 6.4 1 4.2 5.2 8 6.2 14-3.7-5-9.1-7.9-12.6-10.4-4.5-3.3-4.8-6.8-.7-10-1.5-.2-3.2 0-5.1.5z" fill="url(#gold)"/>
+  <path d="M34.1 25.6c5-.3 8.1.7 11.3 4.7-4.8-.7-7.5-1.4-11.3-4.7zM56.5 33.2l2.9-.3c-.7 1-1.6 1.9-2.2 2.3-.1-.7-.3-1.4-.7-2z" fill="#352015"/>
+  <path d="M3.2 40.9c13.7.5 27.7 6.3 34.8 12.4 3.3 2.8 4.2 5.1 2.9 8.2C33.9 53.4 19.6 45.1 3.2 40.9z" fill="url(#tail)"/>
+</svg>
