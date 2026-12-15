@@ -9,6 +9,7 @@ const core = [
   'flutter_bootstrap.js',
   'manifest.json',
   'version.json',
+  'web-version.json',
   'icons/tflogo.png',
   'icons/tflogo-512.png',
   'favicon.png',

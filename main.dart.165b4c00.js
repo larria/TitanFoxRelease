@@ -114867,7 +114867,7 @@ q=t.N
 p=A.Z(o.gu6(),q)
 B.b.dv(p,new A.awJ())
 q=A.Z(p,q)
-q.push("version.json")
+q.push("web-version.json")
 return o.aQa(0,q,"cachebuster="+b)},
 mo(a,b){return this.acL(0,b)},
 acL(a,b){var s=0,r=A.P(t.BB),q,p=this,o,n,m,l,k,j
